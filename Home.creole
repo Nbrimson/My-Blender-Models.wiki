@@ -13,3 +13,7 @@
 {{file:///C:/Users/Nathan/Downloads/Samurai%20Mech.png|A samurai robot}}
 
 //This mini-site was made using GitHub as part of the Gloucester College games design course.//
+[[file:///C:/Users/Nathan/Downloads/Mechanical%20Falcon.png|Test]]
+
+----
+
