@@ -1,3 +1,15 @@
-**Here is a list of all the blender models that I have done:**
+**Mini Blender Gallery**
 
-![A mechanical falcon](file:///C:/Users/Nathan/Downloads/Mechanical%20Falcon.png)
+**Here is a gallery of some of the blender models that I have done so far:**
+
+{{file:///C:/Users/Nathan/Downloads/Mechanical%20Falcon.png|A mechanical falcon}}
+
+{{file:///C:/Users/Nathan/Downloads/Magma%20Golem.png|A Magma Golem}}
+
+{{file:///C:/Users/Nathan/Downloads/Mechanical%20Elephant.png|A robotic elephant}}
+
+{{file:///C:/Users/Nathan/Downloads/Dogu%20Angel%20Mech.png|A dogu mech}}
+
+{{file:///C:/Users/Nathan/Downloads/Samurai%20Mech.png|A samurai robot}}
+
+//This mini-site was made using GitHub as part of the Gloucester College games design course.//
